@@ -1,0 +1,399 @@
+/* --- Global Reset & Modern Setup --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+/* --- 1. Navbar (Interaktif & Responsif) --- */
+.container-navbar {
+    background-color: rgb(5, 51, 5);
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+/* footer*/
+.container-foot{
+    background-color: rgb(12, 75, 12);
+    height: auto;
+    width: auto;
+    text-decoration: none;
+}
+.AUTHOR {
+    color: #f4f4f4;
+    text-align: center;
+    font-weight: bold;
+    text-decoration: none;
+}
+.AUTHOR:hover{
+    background-color: #ccc;
+    transition: ease-in-out 0.2s, 0.5s ;
+
+}
+.navbar-logo a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.ul-navbar {
+    display: flex;
+    list-style: none;
+}
+
+.li-navbar {
+    margin-left: 20px;
+}
+
+.a-navbar {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    padding: 8px 12px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.a-navbar:hover, .a-navbar.active {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* Hamburger Menu (Interaktif) */
+.hamburger {
+    display: none;
+    cursor: pointer;
+    font-size: 2rem;
+    color: white;
+}
+
+/* --- 2. Hero Section (Kekinian) --- */
+.hero-section {
+    height: 60vh;
+    background-image: linear-gradient(rgba(5, 51, 5, 0.7), rgba(5, 51, 5, 0.7)), url('https://images.unsplash.com/photo-1519681393784-d120267933ba?q=80&w=2070&auto=format&fit=crop');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+.hero-section h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.hero-section p {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+.btn-primary {
+    background-color: #e67e22;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #d35400;
+}
+
+/* --- 3. Card Layout (Kekinian) --- */
+h2.section-title {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-top: 40px;
+    margin-bottom: 30px;
+    color: rgb(5, 51, 5);
+}
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.15);
+}
+
+.card-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    /* Placeholder color */
+    background-color: #ddd; 
+}
+
+.card-content {
+    padding: 25px;
+}
+
+.card-content h3 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    color: rgb(5, 51, 5);
+}
+
+.card-content p {
+    margin-bottom: 20px;
+}
+
+/* --- 4. Form (Interaktif) --- */
+.form-container {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    max-width: 600px;
+    margin: 20px auto;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.btn-submit {
+    background-color: rgb(5, 51, 5);
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    width: 100%;
+    font-size: 1rem;
+}
+
+.btn-submit:hover {
+    background-color: rgb(10, 80, 10);
+}
+
+/* --- 5. Trip Detail Page --- */
+.trip-detail-container {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    margin-top: 20px;
+}
+
+.trip-detail-container h1 {
+    color: rgb(5, 51, 5);
+    margin-bottom: 20px;
+}
+
+/* --- 6. Responsive Design (Kekinian) --- */
+@media (max-width: 768px) {
+    .ul-navbar {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        background-color: rgb(5, 51, 5);
+        position: absolute;
+        top: 70px; /* Sesuaikan dengan tinggi navbar Anda */
+        left: 0;
+        text-align: center;
+    }
+    
+    .ul-navbar.active {
+        display: flex; /* Ini yang di-toggle JS */
+    }
+
+    .li-navbar {
+        margin: 15px 0;
+    }
+
+    .hamburger {
+        display: block; /* Tampilkan hamburger di mobile */
+    }
+
+    .hero-section h1 {
+        font-size: 2rem;
+    }
+
+    .hero-section p {
+        font-size: 1rem;
+    }
+}
+
+/* --- 7. Utility & Component Fixes (BARU) --- */
+
+/* Perbaikan untuk gambar header Argopuro */
+.AG {
+    width: 100%;
+    max-height: 40vh; /* Batasi tinggi agar tidak terlalu besar */
+    object-fit: cover; /* Pastikan gambar menutupi area */
+    display: block; /* Hapus spasi bawah default */
+}
+
+/* Kelas utilitas untuk tombol lebar penuh (menggantikan inline style) */
+.btn-full-width {
+    width: 100%;
+    text-align: center;
+    display: block;
+    box-sizing: border-box; /* Pastikan padding tidak merusak lebar */
+}
+
+/* Kelas utilitas untuk tombol non-aktif */
+.btn-disabled {
+    background-color: #aaa;
+    cursor: not-allowed;
+}
+.btn-disabled:hover {
+    background-color: #aaa; /* Tetap sama saat di-hover */
+}
+
+/* Memberi spasi antar tombol yang ditumpuk (di argopuro.html) */
+.btn-primary + .btn-primary {
+    margin-top: 10px;
+}
+
+/* Memperbaiki tombol di kontak.html agar lebarnya pas */
+.card-content .btn-primary {
+    display: block;
+    text-align: center;
+}
+/* --- Konfigurasi Slider Trip --- */
+
+/* Atur ukuran slider dan beri ruang untuk pagination */
+.trip-slider {
+  width: 100%;
+  height: 450px; /* Sesuaikan tinggi slider jika card Anda lebih tinggi */
+  padding-bottom: 50px; /* Ruang untuk titik pagination */
+}
+
+.trip-slider .swiper-slide {
+  /* Membuat card pas di dalam slide */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: auto; /* Biarkan tinggi mengikuti konten card */
+}
+
+.trip-slider .card {
+  /* Pastikan card tidak meregang penuh */
+  width: 90%; /* Lebar card di dalam slide */
+  max-width: 350px; /* Lebar maksimum card */
+  height: 100%; /* Buat semua card sama tinggi */
+  margin: 0;
+}
+
+/* Mengatur warna tombol navigasi agar sesuai tema */
+.swiper-button-next,
+.swiper-button-prev {
+  color: #333; /* Ganti warnanya jika perlu */
+}
+
+.swiper-pagination-bullet-active {
+  background: #333; /* Ganti warnanya agar sesuai tema */
+}
+
+.container-pesan {
+            text-align: center;
+            padding-top: 50px;
+            padding-bottom: 50px;
+        }
+        .pesan-sukses {
+            color: #28a745; /* Hijau */
+        }
+        .pesan-gagal {
+            color: #dc3545; /* Merah */
+        }
+
+/* Style sederhana khusus untuk admin panel */
+        .admin-container {
+            max-width: 900px;
+            margin: 20px auto;
+            padding: 20px;
+            background: #fff;
+            border-radius: 8px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: left;
+        }
+        th {
+            background-color: #f2f2f2;
+        }
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        form .form-group {
+            margin-bottom: 15px;
+        }
+        form label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        form input[type="text"],
+        form input[type="number"],
+        form input[type="date"],
+        form textarea {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+    
+   
